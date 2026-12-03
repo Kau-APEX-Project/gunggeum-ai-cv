@@ -1,0 +1,18 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {summarize,validateManifest} from './public/camera-accuracy/stats.mjs';
+const m=JSON.parse(readFileSync(new URL('./public/camera-accuracy/manifest.json',import.meta.url),'utf8'));
+validateManifest(m);
+const r=m.rows.map(x=>({...x,status:'ok',top3:[x.label,(x.label+1)%60,(x.label+2)%60]}));
+assert.equal(summarize(r,m.rows)[2].accuracy_percent[0],100);
+r[0].top3=[(r[0].label+1)%60,r[0].label,(r[0].label+2)%60];
+assert.deepEqual(summarize(r,m.rows)[2].correct,[717,718,718]);
+r[1].status='error';assert.equal(summarize(r,m.rows)[2].accuracy_percent,null);
+assert.equal(summarize(r.slice(0,10),m.rows)[2].complete,false);
+assert.deepEqual(summarize(r,m.rows).map(x=>x.total),[568,150,718]);
+const bad=structuredClone(m);bad.rows[0].label=60;assert.throws(()=>validateManifest(bad));
+const duplicate=structuredClone(m);duplicate.rows[1]=duplicate.rows[0];assert.throws(()=>validateManifest(duplicate));
+const changed=structuredClone(m);changed.rows[0].name_ko='wrong';assert.throws(()=>validateManifest(changed));
+const app=readFileSync(new URL('./public/camera-accuracy/app.mjs',import.meta.url),'utf8');
+assert(!app.includes('navigator.share'));assert(app.includes('application/json'));assert(app.includes('navigator.clipboard.writeText'));
+console.log('PASS: full/partial/error scoring, Top-k, dataset validation, save paths (11 checks)');
