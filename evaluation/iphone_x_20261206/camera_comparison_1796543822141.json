@@ -1,0 +1,715 @@
+{
+  "schema_version": 2,
+  "created_at": "2026-12-06T07:56:52.586Z",
+  "order": [
+    "weightint8"
+  ],
+  "context": {
+    "device": "IphoneX ",
+    "cache": "first-visit-reported",
+    "href": "https://d32y9k0h7kuy13.cloudfront.net/",
+    "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 16_7_16 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.6.2 Mobile/15E148 Safari/604.1",
+    "language": "ko-KR",
+    "hardware_concurrency": 4,
+    "secure_context": true,
+    "viewport": {
+      "width": 281,
+      "height": 476,
+      "pixel_ratio": 3
+    },
+    "hidden_at_start": false,
+    "visibility_changes": 0
+  },
+  "runs": [
+    {
+      "model": "weightint8",
+      "status": "complete",
+      "errors": [],
+      "measurement": {
+        "schema_version": 1,
+        "measurement_revision": "20261206-compatible-wasm",
+        "instance_id": "a9665404-e371-469c-912f-cb403e19e9ca",
+        "date": "2026-12-06T07:56:59.144Z",
+        "model": "exp_field_002_weightint8",
+        "model_sha256": "8257972fe0edb4a5aeb4b1bfdadd1578e5f4bc03cd981f73929e129ac0fa072c",
+        "runtime_version": "1.17.3",
+        "runtime_policy": "webgpu-1.30.0_wasm-1.17.3",
+        "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 16_7_16 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.6.2 Mobile/15E148 Safari/604.1",
+        "hardwareConcurrency": 4,
+        "secure_context": true,
+        "origin": "https://d32y9k0h7kuy13.cloudfront.net",
+        "context": {
+          "device": "IphoneX ",
+          "cache": "first-visit-reported",
+          "href": "https://d32y9k0h7kuy13.cloudfront.net/",
+          "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 16_7_16 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.6.2 Mobile/15E148 Safari/604.1",
+          "language": "ko-KR",
+          "hardware_concurrency": 4,
+          "secure_context": true,
+          "viewport": {
+            "width": 281,
+            "height": 476,
+            "pixel_ratio": 3
+          },
+          "hidden_at_start": false
+        },
+        "timing_clock": "performance.now",
+        "wasm_threads": 1,
+        "display_metric": "two requestAnimationFrame callbacks after FE confirms candidate DOM commit; paint opportunity estimate, not hardware display timestamp",
+        "preparations": [
+          {
+            "type": "preparation",
+            "mapping_fetch_ms": 100,
+            "model_fetch_ms": 270,
+            "hash_method": "webcrypto",
+            "hash_ms": 13,
+            "session_create_ms": 3794,
+            "model_bytes": 4403288,
+            "total_ms": 4178,
+            "provider": "wasm",
+            "runtime_version": "1.17.3",
+            "fallbacks": [
+              {
+                "stage": "initialization",
+                "reason": "RecognitionError: WebGPU를 사용할 수 없습니다."
+              }
+            ],
+            "recorded_at": "2026-12-06T07:56:56.808Z"
+          },
+          {
+            "type": "screen_entry",
+            "screen_to_ready_ms": 4179,
+            "provider": "wasm"
+          }
+        ],
+        "records": [
+          {
+            "record_id": "a9665404-e371-469c-912f-cb403e19e9ca:1",
+            "trial_id": "photo-001",
+            "source": "comparison-selected-file",
+            "expected_name": null,
+            "recorded_at": "2026-12-06T07:56:56.811Z",
+            "file_bytes": 3684804,
+            "mime": "image/jpeg",
+            "input_started_at": 34308,
+            "status": "displayed",
+            "display_ms": 560,
+            "module_result_ms": 504,
+            "first_photo": true,
+            "hidden_at_start": false,
+            "visibility_epoch": 0,
+            "provider": "wasm",
+            "timing": {
+              "queue_ms": 8,
+              "attempts": [
+                {
+                  "provider": "wasm",
+                  "runtime_version": "1.17.3",
+                  "inference_ms": 377,
+                  "postprocess_ms": 3,
+                  "ok": true
+                }
+              ],
+              "prepare_wait_ms": 1,
+              "preprocess_ms": 109
+            },
+            "preparation": {
+              "mapping_fetch_ms": 100,
+              "model_fetch_ms": 270,
+              "hash_method": "webcrypto",
+              "hash_ms": 13,
+              "session_create_ms": 3794,
+              "model_bytes": 4403288,
+              "total_ms": 4178,
+              "provider": "wasm",
+              "runtime_version": "1.17.3",
+              "fallbacks": [
+                {
+                  "stage": "initialization",
+                  "reason": "RecognitionError: WebGPU를 사용할 수 없습니다."
+                }
+              ]
+            },
+            "fallbacks": [
+              {
+                "stage": "initialization",
+                "reason": "RecognitionError: WebGPU를 사용할 수 없습니다."
+              }
+            ],
+            "candidates": [
+              {
+                "rank": 1,
+                "class_index": 27,
+                "name_ko": "흥복전",
+                "score": 0.9999990553446039,
+                "card_id": "b-207",
+                "mapping_status": "confirmed",
+                "poi_id": "place:heungbokjeon",
+                "building_serial": 207
+              },
+              {
+                "rank": 2,
+                "class_index": 51,
+                "name_ko": "집경당",
+                "score": 3.272565771181606e-7,
+                "card_id": "b-221",
+                "mapping_status": "confirmed",
+                "poi_id": "place:jipgyeongdang",
+                "building_serial": 221
+              },
+              {
+                "rank": 3,
+                "class_index": 41,
+                "name_ko": "사정전",
+                "score": 2.7973698401193475e-7,
+                "card_id": "b-162",
+                "mapping_status": "confirmed",
+                "poi_id": "place:seojeongjeon",
+                "building_serial": 162
+              }
+            ],
+            "visibility_changed": false,
+            "dom_commit_ms": 541.0000000000073,
+            "hidden_at_display": false
+          },
+          {
+            "record_id": "a9665404-e371-469c-912f-cb403e19e9ca:2",
+            "trial_id": "photo-002",
+            "source": "comparison-selected-file",
+            "expected_name": null,
+            "recorded_at": "2026-12-06T07:56:57.368Z",
+            "file_bytes": 9425472,
+            "mime": "image/jpeg",
+            "input_started_at": 34868,
+            "status": "displayed",
+            "display_ms": 379,
+            "module_result_ms": 356.0000000000073,
+            "first_photo": false,
+            "hidden_at_start": false,
+            "visibility_epoch": 0,
+            "provider": "wasm",
+            "timing": {
+              "queue_ms": 1,
+              "attempts": [
+                {
+                  "provider": "wasm",
+                  "runtime_version": "1.17.3",
+                  "inference_ms": 184,
+                  "postprocess_ms": 1.000000000007276,
+                  "ok": true
+                }
+              ],
+              "prepare_wait_ms": 0,
+              "preprocess_ms": 169
+            },
+            "preparation": {
+              "mapping_fetch_ms": 100,
+              "model_fetch_ms": 270,
+              "hash_method": "webcrypto",
+              "hash_ms": 13,
+              "session_create_ms": 3794,
+              "model_bytes": 4403288,
+              "total_ms": 4178,
+              "provider": "wasm",
+              "runtime_version": "1.17.3",
+              "fallbacks": [
+                {
+                  "stage": "initialization",
+                  "reason": "RecognitionError: WebGPU를 사용할 수 없습니다."
+                }
+              ]
+            },
+            "fallbacks": [
+              {
+                "stage": "initialization",
+                "reason": "RecognitionError: WebGPU를 사용할 수 없습니다."
+              }
+            ],
+            "candidates": [
+              {
+                "rank": 1,
+                "class_index": 32,
+                "name_ko": "협생문",
+                "score": 0.9990217947076993,
+                "card_id": "b-209",
+                "mapping_status": "confirmed",
+                "poi_id": "place:hyupsaengmun-gate",
+                "building_serial": 209
+              },
+              {
+                "rank": 2,
+                "class_index": 11,
+                "name_ko": "일중문",
+                "score": 0.000518106979849994,
+                "card_id": "b-196",
+                "mapping_status": "confirmed",
+                "poi_id": "place:iljungmun-gate",
+                "building_serial": 196
+              },
+              {
+                "rank": 3,
+                "class_index": 1,
+                "name_ko": "건숙문",
+                "score": 0.00020278141279653363,
+                "card_id": "b-187",
+                "mapping_status": "confirmed",
+                "poi_id": "place:geonsukmun-gate",
+                "building_serial": 187
+              }
+            ],
+            "visibility_changed": false,
+            "dom_commit_ms": 358,
+            "hidden_at_display": false
+          },
+          {
+            "record_id": "a9665404-e371-469c-912f-cb403e19e9ca:3",
+            "trial_id": "photo-003",
+            "source": "comparison-selected-file",
+            "expected_name": null,
+            "recorded_at": "2026-12-06T07:56:57.747Z",
+            "file_bytes": 4021243,
+            "mime": "image/jpeg",
+            "input_started_at": 35247,
+            "status": "displayed",
+            "display_ms": 263,
+            "module_result_ms": 249,
+            "first_photo": false,
+            "hidden_at_start": false,
+            "visibility_epoch": 0,
+            "provider": "wasm",
+            "timing": {
+              "queue_ms": 2,
+              "attempts": [
+                {
+                  "provider": "wasm",
+                  "runtime_version": "1.17.3",
+                  "inference_ms": 181,
+                  "postprocess_ms": 0,
+                  "ok": true
+                }
+              ],
+              "prepare_wait_ms": 0,
+              "preprocess_ms": 65
+            },
+            "preparation": {
+              "mapping_fetch_ms": 100,
+              "model_fetch_ms": 270,
+              "hash_method": "webcrypto",
+              "hash_ms": 13,
+              "session_create_ms": 3794,
+              "model_bytes": 4403288,
+              "total_ms": 4178,
+              "provider": "wasm",
+              "runtime_version": "1.17.3",
+              "fallbacks": [
+                {
+                  "stage": "initialization",
+                  "reason": "RecognitionError: WebGPU를 사용할 수 없습니다."
+                }
+              ]
+            },
+            "fallbacks": [
+              {
+                "stage": "initialization",
+                "reason": "RecognitionError: WebGPU를 사용할 수 없습니다."
+              }
+            ],
+            "candidates": [
+              {
+                "rank": 1,
+                "class_index": 13,
+                "name_ko": "장안당",
+                "score": 0.9999924636154797,
+                "card_id": "b-198",
+                "mapping_status": "confirmed",
+                "poi_id": "place:jangandang",
+                "building_serial": 198
+              },
+              {
+                "rank": 2,
+                "class_index": 20,
+                "name_ko": "곤녕합",
+                "score": 0.000004848581260094798,
+                "card_id": "b-204",
+                "mapping_status": "confirmed",
+                "poi_id": "place:gonnyeonghap",
+                "building_serial": 204
+              },
+              {
+                "rank": 3,
+                "class_index": 17,
+                "name_ko": "정시합",
+                "score": 8.170292780992939e-7,
+                "card_id": "b-201",
+                "mapping_status": "confirmed",
+                "poi_id": "place:p-31",
+                "building_serial": 201
+              }
+            ],
+            "visibility_changed": false,
+            "dom_commit_ms": 252,
+            "hidden_at_display": false
+          },
+          {
+            "record_id": "a9665404-e371-469c-912f-cb403e19e9ca:4",
+            "trial_id": "photo-004",
+            "source": "comparison-selected-file",
+            "expected_name": null,
+            "recorded_at": "2026-12-06T07:56:58.010Z",
+            "file_bytes": 3524097,
+            "mime": "image/jpeg",
+            "input_started_at": 35510,
+            "status": "displayed",
+            "display_ms": 253,
+            "module_result_ms": 241,
+            "first_photo": false,
+            "hidden_at_start": false,
+            "visibility_epoch": 0,
+            "provider": "wasm",
+            "timing": {
+              "queue_ms": 1,
+              "attempts": [
+                {
+                  "provider": "wasm",
+                  "runtime_version": "1.17.3",
+                  "inference_ms": 181,
+                  "postprocess_ms": 0,
+                  "ok": true
+                }
+              ],
+              "prepare_wait_ms": 0,
+              "preprocess_ms": 59
+            },
+            "preparation": {
+              "mapping_fetch_ms": 100,
+              "model_fetch_ms": 270,
+              "hash_method": "webcrypto",
+              "hash_ms": 13,
+              "session_create_ms": 3794,
+              "model_bytes": 4403288,
+              "total_ms": 4178,
+              "provider": "wasm",
+              "runtime_version": "1.17.3",
+              "fallbacks": [
+                {
+                  "stage": "initialization",
+                  "reason": "RecognitionError: WebGPU를 사용할 수 없습니다."
+                }
+              ]
+            },
+            "fallbacks": [
+              {
+                "stage": "initialization",
+                "reason": "RecognitionError: WebGPU를 사용할 수 없습니다."
+              }
+            ],
+            "candidates": [
+              {
+                "rank": 1,
+                "class_index": 20,
+                "name_ko": "곤녕합",
+                "score": 0.9992597791855722,
+                "card_id": "b-204",
+                "mapping_status": "confirmed",
+                "poi_id": "place:gonnyeonghap",
+                "building_serial": 204
+              },
+              {
+                "rank": 2,
+                "class_index": 19,
+                "name_ko": "녹금당",
+                "score": 0.0006404226579002934,
+                "card_id": "b-203",
+                "mapping_status": "confirmed",
+                "poi_id": "place:p-32",
+                "building_serial": 203
+              },
+              {
+                "rank": 3,
+                "class_index": 18,
+                "name_ko": "복수당",
+                "score": 0.00005268779322514517,
+                "card_id": "b-202",
+                "mapping_status": "confirmed",
+                "poi_id": "place:boksudang",
+                "building_serial": 202
+              }
+            ],
+            "visibility_changed": false,
+            "dom_commit_ms": 243,
+            "hidden_at_display": false
+          },
+          {
+            "record_id": "a9665404-e371-469c-912f-cb403e19e9ca:5",
+            "trial_id": "photo-005",
+            "source": "comparison-selected-file",
+            "expected_name": null,
+            "recorded_at": "2026-12-06T07:56:58.263Z",
+            "file_bytes": 11624368,
+            "mime": "image/jpeg",
+            "input_started_at": 35763,
+            "status": "displayed",
+            "display_ms": 373,
+            "module_result_ms": 364,
+            "first_photo": false,
+            "hidden_at_start": false,
+            "visibility_epoch": 0,
+            "provider": "wasm",
+            "timing": {
+              "queue_ms": 1,
+              "attempts": [
+                {
+                  "provider": "wasm",
+                  "runtime_version": "1.17.3",
+                  "inference_ms": 184,
+                  "postprocess_ms": 0,
+                  "ok": true
+                }
+              ],
+              "prepare_wait_ms": 0,
+              "preprocess_ms": 178
+            },
+            "preparation": {
+              "mapping_fetch_ms": 100,
+              "model_fetch_ms": 270,
+              "hash_method": "webcrypto",
+              "hash_ms": 13,
+              "session_create_ms": 3794,
+              "model_bytes": 4403288,
+              "total_ms": 4178,
+              "provider": "wasm",
+              "runtime_version": "1.17.3",
+              "fallbacks": [
+                {
+                  "stage": "initialization",
+                  "reason": "RecognitionError: WebGPU를 사용할 수 없습니다."
+                }
+              ]
+            },
+            "fallbacks": [
+              {
+                "stage": "initialization",
+                "reason": "RecognitionError: WebGPU를 사용할 수 없습니다."
+              }
+            ],
+            "candidates": [
+              {
+                "rank": 1,
+                "class_index": 39,
+                "name_ko": "강녕전",
+                "score": 0.9736823676119168,
+                "card_id": "b-163",
+                "mapping_status": "confirmed",
+                "poi_id": "place:gangnyeongjeon",
+                "building_serial": 163
+              },
+              {
+                "rank": 2,
+                "class_index": 41,
+                "name_ko": "사정전",
+                "score": 0.024556394786668462,
+                "card_id": "b-162",
+                "mapping_status": "confirmed",
+                "poi_id": "place:seojeongjeon",
+                "building_serial": 162
+              },
+              {
+                "rank": 3,
+                "class_index": 37,
+                "name_ko": "경성전",
+                "score": 0.0007230111851066602,
+                "card_id": "b-212",
+                "mapping_status": "confirmed",
+                "poi_id": "place:gyeongseongjeon",
+                "building_serial": 212
+              }
+            ],
+            "visibility_changed": false,
+            "dom_commit_ms": 366,
+            "hidden_at_display": false
+          },
+          {
+            "record_id": "a9665404-e371-469c-912f-cb403e19e9ca:6",
+            "trial_id": "photo-006",
+            "source": "comparison-selected-file",
+            "expected_name": null,
+            "recorded_at": "2026-12-06T07:56:58.636Z",
+            "file_bytes": 2522259,
+            "mime": "image/jpeg",
+            "input_started_at": 36136,
+            "status": "displayed",
+            "display_ms": 250,
+            "module_result_ms": 238,
+            "first_photo": false,
+            "hidden_at_start": false,
+            "visibility_epoch": 0,
+            "provider": "wasm",
+            "timing": {
+              "queue_ms": 1,
+              "attempts": [
+                {
+                  "provider": "wasm",
+                  "runtime_version": "1.17.3",
+                  "inference_ms": 180,
+                  "postprocess_ms": 0,
+                  "ok": true
+                }
+              ],
+              "prepare_wait_ms": 0,
+              "preprocess_ms": 55
+            },
+            "preparation": {
+              "mapping_fetch_ms": 100,
+              "model_fetch_ms": 270,
+              "hash_method": "webcrypto",
+              "hash_ms": 13,
+              "session_create_ms": 3794,
+              "model_bytes": 4403288,
+              "total_ms": 4178,
+              "provider": "wasm",
+              "runtime_version": "1.17.3",
+              "fallbacks": [
+                {
+                  "stage": "initialization",
+                  "reason": "RecognitionError: WebGPU를 사용할 수 없습니다."
+                }
+              ]
+            },
+            "fallbacks": [
+              {
+                "stage": "initialization",
+                "reason": "RecognitionError: WebGPU를 사용할 수 없습니다."
+              }
+            ],
+            "candidates": [
+              {
+                "rank": 1,
+                "class_index": 44,
+                "name_ko": "근정문",
+                "score": 0.9995965004702546,
+                "card_id": "b-158",
+                "mapping_status": "confirmed",
+                "poi_id": "place:geunjeongmun-gate",
+                "building_serial": 158
+              },
+              {
+                "rank": 2,
+                "class_index": 46,
+                "name_ko": "흥례문",
+                "score": 0.0003945107774285903,
+                "card_id": "b-155",
+                "mapping_status": "confirmed",
+                "poi_id": "place:heungnyemun-gate",
+                "building_serial": 155
+              },
+              {
+                "rank": 3,
+                "class_index": 33,
+                "name_ko": "유화문",
+                "score": 0.0000046924431861698105,
+                "card_id": "b-210",
+                "mapping_status": "confirmed",
+                "poi_id": "place:yuhwamun-gate",
+                "building_serial": 210
+              }
+            ],
+            "visibility_changed": false,
+            "dom_commit_ms": 240,
+            "hidden_at_display": false
+          },
+          {
+            "record_id": "a9665404-e371-469c-912f-cb403e19e9ca:7",
+            "trial_id": "photo-007",
+            "source": "comparison-selected-file",
+            "expected_name": null,
+            "recorded_at": "2026-12-06T07:56:58.886Z",
+            "file_bytes": 4009059,
+            "mime": "image/jpeg",
+            "input_started_at": 36386,
+            "status": "displayed",
+            "display_ms": 258,
+            "module_result_ms": 245,
+            "first_photo": false,
+            "hidden_at_start": false,
+            "visibility_epoch": 0,
+            "provider": "wasm",
+            "timing": {
+              "queue_ms": 2,
+              "attempts": [
+                {
+                  "provider": "wasm",
+                  "runtime_version": "1.17.3",
+                  "inference_ms": 178,
+                  "postprocess_ms": 1,
+                  "ok": true
+                }
+              ],
+              "prepare_wait_ms": 0,
+              "preprocess_ms": 64
+            },
+            "preparation": {
+              "mapping_fetch_ms": 100,
+              "model_fetch_ms": 270,
+              "hash_method": "webcrypto",
+              "hash_ms": 13,
+              "session_create_ms": 3794,
+              "model_bytes": 4403288,
+              "total_ms": 4178,
+              "provider": "wasm",
+              "runtime_version": "1.17.3",
+              "fallbacks": [
+                {
+                  "stage": "initialization",
+                  "reason": "RecognitionError: WebGPU를 사용할 수 없습니다."
+                }
+              ]
+            },
+            "fallbacks": [
+              {
+                "stage": "initialization",
+                "reason": "RecognitionError: WebGPU를 사용할 수 없습니다."
+              }
+            ],
+            "candidates": [
+              {
+                "rank": 1,
+                "class_index": 42,
+                "name_ko": "연길당",
+                "score": 0.9998151508877376,
+                "card_id": "b-215",
+                "mapping_status": "confirmed",
+                "poi_id": "place:yeongildang",
+                "building_serial": 215
+              },
+              {
+                "rank": 2,
+                "class_index": 43,
+                "name_ko": "연생전",
+                "score": 0.0001456892290364953,
+                "card_id": "b-216",
+                "mapping_status": "confirmed",
+                "poi_id": "place:yeonsaengjeon",
+                "building_serial": 216
+              },
+              {
+                "rank": 3,
+                "class_index": 37,
+                "name_ko": "경성전",
+                "score": 0.000013843333171109944,
+                "card_id": "b-212",
+                "mapping_status": "confirmed",
+                "poi_id": "place:gyeongseongjeon",
+                "building_serial": 212
+              }
+            ],
+            "visibility_changed": false,
+            "dom_commit_ms": 247,
+            "hidden_at_display": false
+          }
+        ]
+      }
+    }
+  ],
+  "status": "complete",
+  "protocol": "Sequential models, same files; no artificial warmup. Preparation separate; photo latency starts after preparation. No original image or filename exported."
+}
